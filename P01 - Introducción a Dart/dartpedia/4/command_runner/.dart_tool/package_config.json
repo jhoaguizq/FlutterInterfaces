@@ -1,0 +1,16 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "command_runner",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.8"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.13.3",
+  "flutterRoot": "file:///C:/Users/jhona/Desktop/DAM/Programacion/flutter/flutter",
+  "flutterVersion": "3.47.4",
+  "pubCache": "file:///C:/Users/jhona/AppData/Local/Pub/Cache"
+}
